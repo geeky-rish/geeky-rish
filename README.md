@@ -48,11 +48,11 @@ Refreshed every 6 hours by a GitHub Action in this repo. No third-party servers.
 **Latest activity**
 
 <!-- ACTIVITY:START -->
+- ⬆️ Pushed to [is-a.bot](https://github.com/geeky-rish/is-a.bot) (`main`) · <sub>7 Dec 2026</sub>
 - ⬆️ Pushed to [register](https://github.com/geeky-rish/register) (`main`) · <sub>7 Dec 2026</sub>
 - 🔀 Opened PR #1006 in [is-a.bot](https://github.com/free-domains/is-a.bot) · <sub>7 Dec 2026</sub>
 - 🍴 Forked [is-a.bot](https://github.com/free-domains/is-a.bot) · <sub>7 Dec 2026</sub>
 - 🔀 Opened PR #64671 in [register](https://github.com/is-a-dev/register) · <sub>7 Dec 2026</sub>
-- 🍴 Forked [register](https://github.com/is-a-dev/register) · <sub>7 Dec 2026</sub>
 <!-- ACTIVITY:END -->
 
 ---
