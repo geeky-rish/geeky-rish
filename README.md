@@ -48,11 +48,11 @@ Refreshed every 6 hours by a GitHub Action in this repo. No third-party servers.
 **Latest activity**
 
 <!-- ACTIVITY:START -->
+- ⬆️ Pushed to [rishi-domain-router](https://github.com/geeky-rish/rishi-domain-router) (`main`) · <sub>14 Dec 2026</sub>
+- 🔀 Merged PR #1006 in [is-a.bot](https://github.com/free-domains/is-a.bot) · <sub>14 Dec 2026</sub>
 - 🔀 Merged PR #64671 in [register](https://github.com/is-a-dev/register) · <sub>10 Dec 2026</sub>
 - ⬆️ Pushed to [is-a.bot](https://github.com/geeky-rish/is-a.bot) (`main`) · <sub>7 Dec 2026</sub>
 - ⬆️ Pushed to [register](https://github.com/geeky-rish/register) (`main`) · <sub>7 Dec 2026</sub>
-- 🔀 Opened PR #1006 in [is-a.bot](https://github.com/free-domains/is-a.bot) · <sub>7 Dec 2026</sub>
-- 🍴 Forked [is-a.bot](https://github.com/free-domains/is-a.bot) · <sub>7 Dec 2026</sub>
 <!-- ACTIVITY:END -->
 
 ---
